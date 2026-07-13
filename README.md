@@ -1,7 +1,10 @@
 # SLU Alumni Connect
 
-Alumni engagement platform for Saint Louis University. Live in production, 
-serving 12,000+ alumni records.
+Alumni engagement platform for Saint Louis University. Designed to 
+handle 12,000+ alumni records at institutional scale, deployed as a 
+working prototype with synthetic data modeled on realistic engagement 
+patterns.
+
 
 **Live:** https://slu-alumni-connect-main.vercel.app  
 **Case study:** [your case study URL]
