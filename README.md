@@ -7,7 +7,7 @@ patterns.
 
 
 **Live:** https://slu-alumni-connect-main.vercel.app  
-**Case study:** [your case study URL]
+**Case study:** https://www.harshaasapu.com/case-studies/slu-alumni-connect
 
 ---
 
